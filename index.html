@@ -40,6 +40,55 @@
   .hidden { display: none !important; }
   #frame { width: 100%; height: 100vh; border: 0; }
   body.viewing { padding: 0; display: block; }
+  .btn {
+    display: block;
+    width: 100%;
+    padding: 13px 16px;
+    margin-bottom: 10px;
+    font: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: center;
+    cursor: pointer;
+    background: #2563eb;
+    border: 2px solid #1e40af;
+    border-radius: 10px;
+    color: #ffffff;
+    text-decoration: none;
+  }
+
+  .btn:hover {
+    background: #1d4ed8;
+    border-color: #1e3a8a;
+  }
+
+  .btn:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 3px;
+  }
+
+  .btn small {
+    display: block;
+    font-size: 12px;
+    font-weight: 400;
+    color: #ffffff;
+    opacity: 1;
+    margin-top: 2px;
+  }
+@media (prefers-color-scheme: dark) {
+  body { background: #16181c; color: #e8eaed; }
+  .card { background: #202329; border-color: #32363d; }
+
+  .btn {
+    background: #2563eb;
+    border-color: #93c5fd;
+    color: #ffffff;
+  }
+
+  .btn:hover {
+    background: #1d4ed8;
+  }
+}
 </style>
 </head>
 <body>
